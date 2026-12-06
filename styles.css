@@ -292,13 +292,26 @@ button {
 .nav-actions {
   display: flex;
   align-items: center;
+  gap: 8px;
+}
+
+.nav-cta-group {
+  display: flex;
+  align-items: center;
   gap: 10px;
 }
 
+.nav-call-mobile,
 .nav-directions-mobile {
   display: inline-flex;
-  padding: 8px 13px;
-  font-size: 0.8rem;
+  padding: 8px 12px;
+  font-size: 0.78rem;
+}
+
+.mobile-drawer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .menu-toggle {
@@ -511,6 +524,97 @@ button {
   border-radius: var(--radius-pill);
   text-transform: uppercase;
   letter-spacing: 0.04em;
+}
+
+/* ==========================================================================
+   Owner / Management Banner
+   ========================================================================== */
+
+.proprietor-banner-section {
+  padding: 0 0 12px;
+  background-color: var(--bg-ivory);
+}
+
+.proprietor-banner {
+  background: linear-gradient(135deg, var(--maroon-dark) 0%, var(--maroon) 58%, #7F2338 100%);
+  border: 2px solid var(--gold);
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: #FAF7F2;
+  position: relative;
+  overflow: hidden;
+}
+
+.proprietor-eyebrow {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--gold-light);
+  margin-bottom: 6px;
+}
+
+.proprietor-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.42rem, 3.2vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.22;
+  color: #FFFFFF;
+  margin: 0 0 6px;
+}
+
+.proprietor-title span {
+  color: var(--gold-light);
+}
+
+.proprietor-hindi {
+  font-family: var(--font-hindi);
+  font-size: 1rem;
+  font-weight: 600;
+  color: rgba(250, 247, 242, 0.9);
+  margin: 0;
+}
+
+.proprietor-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(223, 190, 91, 0.3);
+}
+
+.proprietor-phone-block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.proprietor-phone-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-light);
+}
+
+.proprietor-phone-number {
+  font-family: var(--font-display);
+  font-size: clamp(1.32rem, 2.8vw, 1.65rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: 0.01em;
+  transition: color var(--transition);
+}
+
+.proprietor-phone-number:hover {
+  color: var(--gold-light);
+  text-decoration: underline;
 }
 
 /* ==========================================================================
@@ -836,6 +940,15 @@ button {
   text-decoration: underline;
 }
 
+.info-sub-hindi {
+  display: block;
+  font-family: var(--font-hindi);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  margin-top: 2px;
+}
+
 .visit-actions {
   display: flex;
   flex-direction: column;
@@ -979,6 +1092,7 @@ button {
 }
 
 @media (min-width: 900px) {
+  .nav-call-mobile,
   .nav-directions-mobile,
   .menu-toggle,
   .mobile-drawer {
@@ -987,6 +1101,24 @@ button {
 
   .nav-desktop {
     display: flex;
+  }
+
+  .proprietor-banner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 36px;
+  }
+
+  .proprietor-contact {
+    flex-direction: row;
+    align-items: center;
+    gap: 22px;
+    padding-top: 0;
+    padding-left: 28px;
+    border-top: 0;
+    border-left: 1px solid rgba(223, 190, 91, 0.32);
+    flex-shrink: 0;
   }
 
   .hero {
