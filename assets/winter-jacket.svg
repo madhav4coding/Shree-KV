@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Warm Winter Jackets illustration">
+  <defs>
+    <linearGradient id="jkBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#E7D9C5"/>
+    </linearGradient>
+    <linearGradient id="jkBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7D2136"/>
+      <stop offset="100%" stop-color="#501220"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#jkBg)"/>
+  <circle cx="130" cy="115" r="95" fill="#6B1D2F" opacity="0.07"/>
+
+  <!-- Quilted Winter Jacket -->
+  <g transform="translate(150,46)">
+    <path d="M72,38 L120,16 L150,30 L180,16 L228,38 L272,155 L226,172 L210,115 L210,336 L90,336 L90,115 L74,172 L28,155 Z" fill="url(#jkBody)" stroke="#C59B27" stroke-width="2.5"/>
+    <!-- Warm Stand Collar -->
+    <rect x="116" y="12" width="68" height="24" rx="8" fill="#3E0C18" stroke="#DFBE5B" stroke-width="1.8"/>
+    <!-- Center Zip -->
+    <line x1="150" y1="36" x2="150" y2="336" stroke="#DFBE5B" stroke-width="4"/>
+    <!-- Quilted Puffer Ribs -->
+    <line x1="90" y1="100" x2="210" y2="100" stroke="#DFBE5B" stroke-width="1.5" opacity="0.5"/>
+    <line x1="90" y1="158" x2="210" y2="158" stroke="#DFBE5B" stroke-width="1.5" opacity="0.5"/>
+    <line x1="90" y1="216" x2="210" y2="216" stroke="#DFBE5B" stroke-width="1.5" opacity="0.5"/>
+    <line x1="90" y1="274" x2="210" y2="274" stroke="#DFBE5B" stroke-width="1.5" opacity="0.5"/>
+    <!-- Side Pockets -->
+    <line x1="104" y1="234" x2="128" y2="262" stroke="#DFBE5B" stroke-width="3" stroke-linecap="round"/>
+    <line x1="196" y1="234" x2="172" y2="262" stroke="#DFBE5B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

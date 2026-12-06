@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Banarasi Sarees illustration">
+  <defs>
+    <linearGradient id="banBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#581223"/>
+      <stop offset="100%" stop-color="#3C0A16"/>
+    </linearGradient>
+    <linearGradient id="zariGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A8801A"/>
+      <stop offset="50%" stop-color="#F1D57A"/>
+      <stop offset="100%" stop-color="#A8801A"/>
+    </linearGradient>
+    <pattern id="banButi" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M19,11 L24,19 L19,27 L14,19 Z" fill="#E5C567" opacity="0.5"/>
+      <circle cx="19" cy="19" r="2.2" fill="#6B1D2F"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="450" fill="url(#banBg)"/>
+  <rect width="600" height="450" fill="url(#banButi)"/>
+
+  <!-- Grand Banarasi Pallu Drape -->
+  <path d="M68,395 C155,280 220,165 295,65 L515,65 C468,195 425,310 365,395 Z" fill="#7D1D35" stroke="url(#zariGold)" stroke-width="3"/>
+  <path d="M68,395 C155,280 220,165 295,65 L515,65 C468,195 425,310 365,395 Z" fill="url(#banButi)"/>
+  <!-- Rich Gold Zari Pallu -->
+  <path d="M68,395 L365,395 L412,324 L118,324 Z" fill="url(#zariGold)"/>
+  <path d="M128,342 L396,342" stroke="#6B1D2F" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <path d="M98,370 L378,370" stroke="#6B1D2F" stroke-width="3.5" stroke-dasharray="4 6"/>
+</svg>

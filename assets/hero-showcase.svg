@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="heroImgTitle">
+  <title id="heroImgTitle">Curated display of sarees, cotton dhotis, gamcha, and winter blankets at Shri Krishna Vastralay</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#581424"/>
+      <stop offset="55%" stop-color="#6B1D2F"/>
+      <stop offset="100%" stop-color="#3E0C18"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5C567"/>
+      <stop offset="50%" stop-color="#C59B27"/>
+      <stop offset="100%" stop-color="#9A7414"/>
+    </linearGradient>
+    <linearGradient id="ivoryFold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EDE2CF"/>
+    </linearGradient>
+    <pattern id="zariDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.4" fill="#C59B27" opacity="0.28"/>
+      <circle cx="0" cy="0" r="1" fill="#C59B27" opacity="0.2"/>
+      <circle cx="24" cy="24" r="1" fill="#C59B27" opacity="0.2"/>
+    </pattern>
+    <pattern id="gamchaCheck" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#FAF7F2"/>
+      <rect width="8" height="16" fill="#8C253D" opacity="0.72"/>
+      <rect width="16" height="8" fill="#6B1D2F" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <rect width="800" height="600" fill="url(#zariDots)"/>
+
+  <!-- Decorative Ornamental Arch -->
+  <path d="M90,560 L90,210 C90,105 220,45 400,45 C580,45 710,105 710,210 L710,560" fill="none" stroke="url(#goldGrad)" stroke-width="2" opacity="0.45"/>
+  <path d="M110,560 L110,216 C110,122 232,65 400,65 C568,65 690,122 690,216 L690,560" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="6 6" opacity="0.5"/>
+
+  <!-- Mandala Motif Top Center -->
+  <g transform="translate(400,132)" opacity="0.9">
+    <circle r="44" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+    <circle r="30" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="4 4"/>
+    <path d="M0,-40 C9,-20 9,-10 0,0 C-9,-10 -9,-20 0,-40 Z" fill="url(#goldGrad)" opacity="0.82"/>
+    <path d="M0,40 C9,20 9,10 0,0 C-9,10 -9,20 0,40 Z" fill="url(#goldGrad)" opacity="0.82"/>
+    <path d="M-40,0 C-20,9 -10,9 0,0 C-10,-9 -20,-9 -40,0 Z" fill="url(#goldGrad)" opacity="0.82"/>
+    <path d="M40,0 C20,9 10,9 0,0 C10,-9 20,-9 40,0 Z" fill="url(#goldGrad)" opacity="0.82"/>
+    <circle r="6.5" fill="#FAF7F2"/>
+  </g>
+
+  <!-- Folded Sarees & Dhotis Left Stack -->
+  <g transform="translate(150,230)">
+    <!-- Bottom Warm Blanket Fold -->
+    <rect x="-8" y="168" width="250" height="58" rx="12" fill="#4E1220" stroke="#DFBE5B" stroke-width="1.5"/>
+    <rect x="8" y="180" width="218" height="10" rx="4" fill="#C59B27" opacity="0.7"/>
+    <!-- Silk & Banarasi Sarees -->
+    <rect x="0" y="114" width="234" height="56" rx="10" fill="#8C253D" stroke="#C59B27" stroke-width="1.5"/>
+    <rect x="16" y="127" width="202" height="12" fill="url(#goldGrad)" opacity="0.9"/>
+    <rect x="14" y="64" width="225" height="54" rx="10" fill="#A6324B" stroke="#E5C567" stroke-width="1.5"/>
+    <rect x="28" y="76" width="197" height="10" fill="url(#goldGrad)" opacity="0.92"/>
+    <!-- Pure Cotton Dhoti Top Fold -->
+    <rect x="8" y="14" width="228" height="52" rx="10" fill="url(#ivoryFold)" stroke="#C59B27" stroke-width="1.5"/>
+    <rect x="22" y="25" width="200" height="10" fill="#6B1D2F" opacity="0.85"/>
+    <rect x="22" y="40" width="200" height="4" fill="url(#goldGrad)"/>
+  </g>
+
+  <!-- Draped Banarasi Saree + Traditional Gamcha Right -->
+  <g transform="translate(432,208)">
+    <!-- Draped Saree Pallu -->
+    <path d="M25,24 L195,24 C215,105 220,185 185,250 L15,250 C45,175 45,95 25,24 Z" fill="#9A2641" stroke="url(#goldGrad)" stroke-width="2.2"/>
+    <path d="M18,205 L196,205 L185,250 L15,250 Z" fill="url(#goldGrad)"/>
+    <path d="M40,222 L182,222" stroke="#6B1D2F" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <path d="M30,236 L178,236" stroke="#6B1D2F" stroke-width="2.5" stroke-dasharray="3 5"/>
+
+    <!-- Checkered Gamcha Folded Beside -->
+    <g transform="translate(132,126) rotate(7)">
+      <rect x="0" y="0" width="96" height="118" rx="8" fill="url(#gamchaCheck)" stroke="#DFBE5B" stroke-width="2"/>
+      <line x1="8" y1="118" x2="8" y2="128" stroke="#FAF7F2" stroke-width="2"/>
+      <line x1="24" y1="118" x2="24" y2="128" stroke="#FAF7F2" stroke-width="2"/>
+      <line x1="40" y1="118" x2="40" y2="128" stroke="#FAF7F2" stroke-width="2"/>
+      <line x1="56" y1="118" x2="56" y2="128" stroke="#FAF7F2" stroke-width="2"/>
+      <line x1="72" y1="118" x2="72" y2="128" stroke="#FAF7F2" stroke-width="2"/>
+      <line x1="88" y1="118" x2="88" y2="128" stroke="#FAF7F2" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

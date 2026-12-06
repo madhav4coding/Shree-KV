@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Silk Sarees illustration">
+  <defs>
+    <linearGradient id="silkBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EDE0"/>
+      <stop offset="100%" stop-color="#E4D3B8"/>
+    </linearGradient>
+    <linearGradient id="silkFold1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8F223C"/>
+      <stop offset="50%" stop-color="#6B1D2F"/>
+      <stop offset="100%" stop-color="#4A0F1D"/>
+    </linearGradient>
+    <linearGradient id="silkGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B98E20"/>
+      <stop offset="50%" stop-color="#EDD074"/>
+      <stop offset="100%" stop-color="#B98E20"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#silkBg)"/>
+  <circle cx="130" cy="115" r="95" fill="#6B1D2F" opacity="0.07"/>
+
+  <!-- Stacked & Draped Lustrous Silk Sarees -->
+  <g transform="translate(95,70)">
+    <rect x="45" y="15" width="315" height="90" rx="14" fill="#FAF7F2" stroke="#C59B27" stroke-width="2.5"/>
+    <rect x="45" y="68" width="315" height="22" fill="url(#silkGold)"/>
+    <rect x="20" y="95" width="335" height="105" rx="14" fill="#A6324B" stroke="#DFBE5B" stroke-width="2.5"/>
+    <rect x="20" y="160" width="335" height="24" fill="url(#silkGold)"/>
+    <rect x="50" y="185" width="320" height="115" rx="14" fill="url(#silkFold1)" stroke="url(#silkGold)" stroke-width="2.5"/>
+    <rect x="50" y="255" width="320" height="26" fill="url(#silkGold)"/>
+    <line x1="65" y1="268" x2="355" y2="268" stroke="#6B1D2F" stroke-width="2.5" stroke-dasharray="6 5"/>
+  </g>
+</svg>
